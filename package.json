@@ -1,0 +1,21 @@
+{
+  "name": "merge-sorted-arrays",
+  "version": "1.0.0",
+  "description": "Merge three sorted integer arrays into one ascending array without a sort function",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "npm run build && node dist/main.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
